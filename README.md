@@ -9,6 +9,9 @@
 </div>
 
 <div align="center">
+  <a href="https://opikpixel.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-opikpixel.github.io-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
   <a href="https://instagram.com/kropik.l" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
@@ -62,7 +65,15 @@ Hello! Saya **Lutfi Alhamsyah**, mahasiswa Teknik Informatika yang suka membangu
   <img src="https://streak-stats.demolab.com?user=opikpixel&theme=tokyonight&hide_border=true&background=0f172a&stroke=7dd3fc&ring=8b5cf6&fire=fb7185&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=7dd3fc" />
 </p>
 
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=opikpixel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
 ---
 
 ### 🌱 Mission
 Saya ingin terus berkembang sebagai developer yang bukan hanya bisa coding, tetapi juga memahami produk, user, dan dampak dari teknologi yang dibuat.
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=opikpixel&label=Profile%20Views&color=8B5CF6&style=flat-square" />
+</p>
