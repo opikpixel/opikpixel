@@ -4,12 +4,15 @@
 
 <div align="center">
   <h1>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=LUTFI+ALHAMSYAH;Student+Developer;Cloud+%26+Product+Mindset" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=LUTFI+ALHAMSYAH;Student+Developer;Tech+%26+Product+Mindset" />
   </h1>
 </div>
 
 <div align="center">
-  <a href="https://linkedin.com" target="_blank">
+  <a href="https://instagram.com/kropik.l" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/lutfi-alhamsyah" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/opikpixel" target="_blank">
@@ -22,7 +25,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Product%20IT-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Learning-Cloud%20%26%20Agile-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Learning-Software%20%26%20Agile-22C55E?style=flat-square" />
   <img src="https://img.shields.io/badge/Location-Bandung-06B6D4?style=flat-square" />
 </p>
 
@@ -30,13 +33,13 @@
 
 # 🚀 Intro
 
-Hello! Saya **Lutfi Alhamsyah**, mahasiswa Teknik Informatika yang suka membangun ide menjadi solusi nyata. Saya tertarik pada teknologi, product thinking, dan cloud ecosystem. Di repo ini, saya menaruh hasil eksperimen, project mini, serta ide yang terus berkembang.
+Hello! Saya **Lutfi Alhamsyah**, mahasiswa Teknik Informatika yang suka membangun ide menjadi solusi nyata. Saya tertarik pada teknologi, product thinking, dan software development. Di repo ini, saya menaruh hasil eksperimen, project mini, serta ide yang terus berkembang.
 
 ---
 
 ### 💡 What I Do
 - 🧠 Merancang ide dan solusi digital
-- ☁️ Mempelajari cloud dan teknologi modern
+- 💻 Mempelajari teknologi modern & software engineering
 - 📦 Menyusun project yang praktis dan berguna
 - 🧩 Menggabungkan logika, desain, dan product thinking
 
@@ -44,7 +47,7 @@ Hello! Saya **Lutfi Alhamsyah**, mahasiswa Teknik Informatika yang suka membangu
 
 ### 🧰 Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,git,github,gcp,notion,obsidian,jira,clickup,windows,discord,spotify&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,git,github,notion,obsidian,windows,discord,spotify&perline=7" />
 </p>
 
 ---
