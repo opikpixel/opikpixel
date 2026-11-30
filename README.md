@@ -69,6 +69,10 @@ Hello! Saya **Lutfi Alhamsyah**, mahasiswa Teknik Informatika yang suka membangu
   <img src="https://github-trophies.vercel.app/?username=opikpixel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
 </p>
 
+<p align="center">
+  <img src="game.gif" alt="GitHub Contribution Space Shooter" />
+</p>
+
 ---
 
 ### 🌱 Mission
